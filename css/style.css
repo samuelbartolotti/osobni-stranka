@@ -171,21 +171,49 @@ footer {
 }
 
 @media (prefers-contrast: more) {
-  body {
-    background-color: white;
-    color: black;
+  :root {
+    --pozadi: #ffffff;
+    --text: #000000;
+    --karta: #ffffff;
+    --hlavicka: #ffffff;
+    --odkaz: #000000;
+    --okraj: #000000;
+  }
+
+  body,
+  header,
+  nav,
+  main,
+  section,
+  .card,
+  footer,
+  table,
+  th,
+  td {
+    background-image: none;
   }
 
   a {
-    color: black;
-    font-weight: bold;
+    color: #000000;
     text-decoration: underline;
+    font-weight: bold;
   }
 
   .card,
   th,
   td {
-    border: 0.15rem solid black;
+    border: 0.15rem solid #000000;
+  }
+
+  a:focus-visible {
+    outline: 0.2rem solid #000000;
+    outline-offset: 0.2rem;
+  }
+
+  .skip-link {
+    background-color: #ffffff;
+    color: #000000;
+    border: 0.15rem solid #000000;
   }
 }
 
@@ -219,5 +247,31 @@ footer {
     background-color: Canvas;
     color: CanvasText;
     border: 1px solid CanvasText;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    color-scheme: dark;
+    --pozadi: #000000;
+    --text: #ffffff;
+    --karta: #000000;
+    --hlavicka: #000000;
+    --odkaz: #ffffff;
+    --okraj: #ffffff;
+  }
+
+  a {
+    color: #ffffff;
+  }
+
+  .card,
+  th,
+  td {
+    border-color: #ffffff;
+  }
+
+  a:focus-visible {
+    outline-color: #ffffff;
   }
 }
