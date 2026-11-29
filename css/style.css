@@ -1,3 +1,14 @@
+:root {
+  color-scheme: light;
+
+  --pozadi: #f1f5f9;
+  --text: #172033;
+  --karta: #ffffff;
+  --hlavicka: #dbeafe;
+  --odkaz: #0645ad;
+  --okraj: #64748b;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -11,14 +22,14 @@ body {
   font-family: Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  background-color: #f1f5f9;
-  color: #172033;
+  background-color: var(--pozadi);
+  color: var(--text);
 }
 
 header {
   padding: 2rem 1rem;
   text-align: center;
-  background-color: #dbeafe;
+  background-color: var(--hlavicka);
 }
 
 nav ul {
@@ -36,7 +47,7 @@ nav a {
 }
 
 a {
-  color: #0645ad;
+  color: var(--odkaz);
 }
 
 main {
@@ -58,18 +69,17 @@ h2 {
 }
 
 .hobby-list {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 1rem;
 }
 
 .card {
-  flex: 1 1 15rem;
   min-width: 0;
   padding: 1rem;
-  background-color: white;
-  color: #172033;
-  border: 1px solid #64748b;
+  background-color: var(--karta);
+  color: var(--text);
+  border: 1px solid var(--okraj);
   border-radius: 0.5rem;
 }
 
@@ -101,7 +111,7 @@ td {
 }
 
 th {
-  background-color: #dbeafe;
+  background-color: var(--hlavicka);
 }
 
 .skip-link {
@@ -126,7 +136,7 @@ a:focus-visible {
 footer {
   padding: 1rem;
   text-align: center;
-  background-color: #dbeafe;
+  background-color: var(--hlavicka);
 }
 
 @media (min-width: 40rem) {
@@ -219,5 +229,46 @@ footer {
     background-color: Canvas;
     color: CanvasText;
     border: 1px solid CanvasText;
+  }
+}
+
+@media (min-width: 40em) {
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .hobby-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 60em) {
+  .hobby-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 80em) {
+  header {
+    padding: 3rem 1rem;
+  }
+
+  main {
+    max-width: 75rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --pozadi: #111827;
+    --text: #f9fafb;
+    --karta: #1f2937;
+    --hlavicka: #1f2937;
+    --odkaz: #93c5fd;
+    --okraj: #9ca3af;
   }
 }
