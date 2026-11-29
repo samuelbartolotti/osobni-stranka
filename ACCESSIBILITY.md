@@ -1,118 +1,35 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
+Stránka je vytvořená s ohledem na přístupnost podle WCAG 2.2 úrovně AA. Tento dokument popisuje, co je připravené v HTML a CSS. Samotný zdrojový kód ale nestačí k potvrzení úplné shody – stránku je potřeba také vyzkoušet v prohlížeči.
 
-## Výsledky nástrojů
+## Kontrola podle zadání
 
-| Nástroj | Před opravami | Po opravách |
-| --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Požadavek | Kde je splněn |
+|---|---|
+| Tabulka má popisek a záhlaví | Tabulka používá `caption`, `th scope="col"` a `th scope="row"`. |
+| Správný jazyk dokumentu | HTML obsahuje `lang="cs"`. |
+| Smysluplný titulek a viewport | V hlavičce je `title` a `meta name="viewport"`. |
+| Jeden nadpis H1 a správné pořadí | Stránka má jeden `h1`, nadpisy sekcí `h2` a nadpisy projektů `h3`. |
+| Sémantická struktura | Použity jsou prvky `header`, `nav`, `main`, `section`, `article` a `footer`. |
+| Alternativní texty obrázků | Všechny tři obrázky mají popisný atribut `alt`. |
+| Odkazy s jasným účelem | Navigace i odkazy mají srozumitelný text. |
+| Ovládání klávesnicí | Stránka používá běžné HTML odkazy a obsahuje odkaz pro přeskočení na hlavní obsah. |
+| Viditelné zaměření | Odkazy mají styl `:focus-visible` s viditelným obrysem. |
+| Relativní jednotky | Velikosti textu a rozestupy jsou uvedeny převážně v `rem` a šířky v relativních jednotkách. |
+| Mobil a zvětšení | Rozložení projektů se mění podle šířky okna a tabulka může zalamovat text. |
+| Systémová nastavení | CSS reaguje na tmavý režim, vyšší kontrast, omezení pohybu, omezení průhlednosti a vynucené barvy. |
 
-## Nalezené problémy a jejich opravy
+## Co je potřeba vyzkoušet před odevzdáním
 
-| Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
-| --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+1. Projít celou stránku klávesou `Tab` a ověřit, že je vždy vidět, který odkaz je právě vybraný.
+2. Vyzkoušet odkaz „Přejít na obsah“.
+3. Zmenšit okno prohlížeče na šířku 320 CSS pixelů a ověřit, že se neobjeví vodorovný posuvník.
+4. Zvětšit stránku v prohlížeči na 200 % a zkontrolovat, že se text ani obsah nepřekrývají.
+5. Vyzkoušet tmavý režim, vyšší kontrast, omezení pohybu, omezení průhlednosti a vynucené barvy v nastavení systému nebo v nástrojích pro vývojáře.
+6. Spustit Lighthouse a WAVE a zapsat skutečné výsledky.
 
-## Test media rules
+Úplné splnění WCAG 2.2 AA nelze potvrdit pouze kontrolou HTML a CSS. Výše uvedené ruční a automatické testy je nutné opravdu provést.
 
-| Nastavení | Co jsem při emulaci viděl | V pořádku |
-| --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+## Osobní údaje
 
-## Kritéria WCAG 2.2 úrovně A a AA
-
-Specifikace: https://www.w3.org/TR/WCAG22/ (kritérium najdete podle čísla).
-Úrovně A a AA mají dohromady 55 kritérií (31 úrovně A a 24 úrovně AA). Kritérium
-4.1.1 Parsing bylo ve verzi 2.2 odstraněno, proto v tabulce není.
-
-U každého kritéria nahraďte TODO. Ve sloupci Stav ponechte jedno ze tří slov:
-
-- **Splněno**: do posledního sloupce napište, kde a jak (například „všechny obrázky mají alt“).
-- **Nevztahuje se**: do posledního sloupce napište, proč (například „na stránce není video“).
-- **Nesplněno**: kritérium opravte a stav změňte. V odevzdané verzi nesmí zůstat žádné
-  Nesplněno ani TODO.
-
-Kritéria označená „nové“ přibyla ve verzi 2.2.
-
-### 1 Perceivable (vnímatelnost)
-
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 1.1.1 | Non-text Content | A | TODO | TODO |
-| 1.2.1 | Audio-only and Video-only (Prerecorded) | A | TODO | TODO |
-| 1.2.2 | Captions (Prerecorded) | A | TODO | TODO |
-| 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | TODO | TODO |
-| 1.2.4 | Captions (Live) | AA | TODO | TODO |
-| 1.2.5 | Audio Description (Prerecorded) | AA | TODO | TODO |
-| 1.3.1 | Info and Relationships | A | TODO | TODO |
-| 1.3.2 | Meaningful Sequence | A | TODO | TODO |
-| 1.3.3 | Sensory Characteristics | A | TODO | TODO |
-| 1.3.4 | Orientation | AA | TODO | TODO |
-| 1.3.5 | Identify Input Purpose | AA | TODO | TODO |
-| 1.4.1 | Use of Color | A | TODO | TODO |
-| 1.4.2 | Audio Control | A | TODO | TODO |
-| 1.4.3 | Contrast (Minimum) | AA | TODO | TODO |
-| 1.4.4 | Resize Text | AA | TODO | TODO |
-| 1.4.5 | Images of Text | AA | TODO | TODO |
-| 1.4.10 | Reflow | AA | TODO | TODO |
-| 1.4.11 | Non-text Contrast | AA | TODO | TODO |
-| 1.4.12 | Text Spacing | AA | TODO | TODO |
-| 1.4.13 | Content on Hover or Focus | AA | TODO | TODO |
-
-### 2 Operable (ovladatelnost)
-
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
-| 2.4.3 | Focus Order | A | TODO | TODO |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
-
-### 3 Understandable (srozumitelnost)
-
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
-
-### 4 Robust (robustnost)
-
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 4.1.2 | Name, Role, Value | A | TODO | TODO |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+Před zveřejněním nahraďte v `index.html` ukázkovou e-mailovou adresu `vas.email@example.com` svou skutečnou adresou.

@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: #f1f5f9;
+  color: #172033;
+}
+
+header {
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: #dbeafe;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem;
+}
+
+a {
+  color: #0645ad;
+}
+
+main {
+  width: 90%;
+  max-width: 70rem;
+  margin: 2rem auto;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1 1 15rem;
+  min-width: 0;
+  padding: 1rem;
+  background-color: white;
+  color: #172033;
+  border: 1px solid #64748b;
+  border-radius: 0.5rem;
+}
+
+.card img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  border-radius: 0.3rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+  font-weight: bold;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border: 1px solid #64748b;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background-color: #dbeafe;
+}
+
+.skip-link {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  padding: 0.75rem;
+  background-color: white;
+  color: #172033;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+a:focus-visible {
+  outline: 0.2rem solid #e11d48;
+  outline-offset: 0.2rem;
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  background-color: #dbeafe;
+}
+
+@media (min-width: 40rem) {
+  header {
+    padding: 3rem 1rem;
+  }
+
+  .hobby-list {
+    gap: 1.5rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #111827;
+    color: #f9fafb;
+  }
+
+  header,
+  footer {
+    background-color: #1f2937;
+  }
+
+  .card {
+    background-color: #1f2937;
+    color: #f9fafb;
+    border-color: #9ca3af;
+  }
+
+  th {
+    background-color: #374151;
+  }
+
+  a {
+    color: #93c5fd;
+  }
+
+  .skip-link {
+    background-color: #1f2937;
+    color: white;
+  }
+}
+
+@media (prefers-contrast: more) {
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  a {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+
+  .card,
+  th,
+  td {
+    border: 0.15rem solid black;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  header,
+  footer,
+  .card {
+    background-color: Canvas;
+    color: CanvasText;
+  }
+}
+
+@media (forced-colors: active) {
+  .card,
+  th,
+  td {
+    border: 1px solid CanvasText;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  .skip-link {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+}
