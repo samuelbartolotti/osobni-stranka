@@ -58,6 +58,7 @@ Přehled implementovaných postupů a kritérií WCAG 2.2 A/AA je v `ACCESSIBILI
 
 ## Media rules
 
-| Pravidlo   | Co se mění a proč                                                                      |
-| ---------- | -------------------------------------------------------------------------------------- |
-| Šířka okna | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky. |
+| Pravidlo    | Co se mění a proč                                                                                                    |
+| ----------- | -------------------------------------------------------------------------------------------------------------------- |
+| Šířka okna  | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky.                               |
+| Tmavý režim | Pomocí prefers-color-scheme a CSS proměnných se barvy stránky přizpůsobují tmavému nebo světlému nastavení zařízení. |
