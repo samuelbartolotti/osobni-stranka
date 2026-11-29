@@ -55,3 +55,9 @@ V repozitáři otevřete **Settings → Pages**. Jako zdroj zvolte **Deploy from
 ## Přístupnost
 
 Přehled implementovaných postupů a kritérií WCAG 2.2 A/AA je v `ACCESSIBILITY.md`. Automatické audity Lighthouse a WAVE a ruční testy v cílovém prohlížeči je nutné skutečně spustit a jejich výsledky do zprávy doplnit.
+
+## Media rules
+
+| Pravidlo   | Co se mění a proč                                                                      |
+| ---------- | -------------------------------------------------------------------------------------- |
+| Šířka okna | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky. |
