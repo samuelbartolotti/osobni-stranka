@@ -191,25 +191,6 @@ footer {
   }
 }
 
-@media (prefers-contrast: more) {
-  body {
-    background-color: white;
-    color: black;
-  }
-
-  a {
-    color: black;
-    font-weight: bold;
-    text-decoration: underline;
-  }
-
-  .card,
-  th,
-  td {
-    border: 0.15rem solid black;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -307,22 +288,37 @@ footer {
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-
-    --pozadi: #111827;
-    --text: #f9fafb;
-    --karta: rgba(31, 41, 55, 0.9);
-    --hlavicka: #1f2937;
-    --odkaz: #93c5fd;
-    --okraj: #9ca3af;
-  }
-}
-
 @media (prefers-reduced-transparency: reduce) {
   .card {
     background-color: var(--hlavicka);
     backdrop-filter: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    color-scheme: dark;
+
+    --pozadi: #000000;
+    --text: #ffffff;
+    --karta: #000000;
+    --hlavicka: #000000;
+    --odkaz: #ffffff;
+    --okraj: #ffffff;
+  }
+
+  a {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .card,
+  th,
+  td {
+    border: 2px solid #ffffff;
+  }
+
+  a:focus-visible {
+    outline: 3px solid #ffffff;
   }
 }
