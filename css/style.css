@@ -3,7 +3,7 @@
 
   --pozadi: #f1f5f9;
   --text: #172033;
-  --karta: #ffffff;
+  --karta: rgba(255, 255, 255, 0.9);
   --hlavicka: #dbeafe;
   --odkaz: #0645ad;
   --okraj: #64748b;
@@ -81,6 +81,7 @@ h2 {
   color: var(--text);
   border: 1px solid var(--okraj);
   border-radius: 0.5rem;
+  backdrop-filter: blur(0.5rem);
 }
 
 .card img {
@@ -287,9 +288,16 @@ footer {
 
     --pozadi: #111827;
     --text: #f9fafb;
-    --karta: #1f2937;
+    --karta: rgba(31, 41, 55, 0.9);
     --hlavicka: #1f2937;
     --odkaz: #93c5fd;
     --okraj: #9ca3af;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: var(--hlavicka);
+    backdrop-filter: none;
   }
 }
