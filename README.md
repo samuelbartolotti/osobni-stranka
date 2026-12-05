@@ -64,3 +64,6 @@ Přehled implementovaných postupů a kritérií WCAG 2.2 A/AA je v `ACCESSIBILI
 | Omezený pohyb  | Pomocí prefers-reduced-motion se vypnou animace, přechody a plynulé rolování.                         |
 | Průhlednost    | Pomocí prefers-reduced-transparency se průhledná pozadí nahradí plnými barvami a vypne se rozostření. |
 | Vynucené barvy | Pomocí forced-colors se používají systémové barvy a zachovávají se viditelné okraje karet a fokus.    |
+
+Stránka také ošetřuje kombinaci tmavého režimu a vyššího kontrastu.
+Při současném zapnutí obou nastavení používá černé pozadí a bílý text.
