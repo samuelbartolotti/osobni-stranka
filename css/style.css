@@ -164,6 +164,11 @@ footer {
     background-color: #1f2937;
     color: #f9fafb;
     border-color: #9ca3af;
+    transition: transform 0.2s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-0.2rem);
   }
 
   th {
@@ -172,6 +177,11 @@ footer {
 
   a {
     color: #93c5fd;
+    transition: color 0.2s ease;
+  }
+
+  a:hover {
+    text-decoration: underline;
   }
 
   .skip-link {
@@ -202,6 +212,17 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .card:hover {
+    transform: none;
   }
 }
 
