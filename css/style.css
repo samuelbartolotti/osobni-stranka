@@ -237,20 +237,45 @@ footer {
 }
 
 @media (forced-colors: active) {
-  .card,
-  th,
-  td {
-    border: 1px solid CanvasText;
+  .card {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  button {
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 2px solid ButtonBorder;
+    box-shadow: none;
   }
 
   a {
     color: LinkText;
+    text-decoration: underline;
+  }
+
+  th,
+  td {
+    border: 2px solid CanvasText;
   }
 
   .skip-link {
     background-color: Canvas;
     color: CanvasText;
-    border: 1px solid CanvasText;
+    border: 2px solid CanvasText;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+
+  .card:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
   }
 }
 
