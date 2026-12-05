@@ -58,8 +58,9 @@ Přehled implementovaných postupů a kritérií WCAG 2.2 A/AA je v `ACCESSIBILI
 
 ## Media rules
 
-| Pravidlo      | Co se mění a proč                                                                                     |
-| ------------- | ----------------------------------------------------------------------------------------------------- |
-| Šířka okna    | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky.                |
-| Omezený pohyb | Pomocí prefers-reduced-motion se vypnou animace, přechody a plynulé rolování.                         |
-| Průhlednost   | Pomocí prefers-reduced-transparency se průhledná pozadí nahradí plnými barvami a vypne se rozostření. |
+| Pravidlo       | Co se mění a proč                                                                                     |
+| -------------- | ----------------------------------------------------------------------------------------------------- |
+| Šířka okna     | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky.                |
+| Omezený pohyb  | Pomocí prefers-reduced-motion se vypnou animace, přechody a plynulé rolování.                         |
+| Průhlednost    | Pomocí prefers-reduced-transparency se průhledná pozadí nahradí plnými barvami a vypne se rozostření. |
+| Vynucené barvy | Pomocí forced-colors se používají systémové barvy a zachovávají se viditelné okraje karet a fokus.    |
