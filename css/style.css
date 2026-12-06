@@ -326,7 +326,8 @@ footer {
 
 @media (prefers-reduced-transparency: reduce) {
   .card {
-    background-color: var(--hlavicka);
+    background-color: Canvas;
+    color: CanvasText;
     backdrop-filter: none;
   }
 }
