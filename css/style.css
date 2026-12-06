@@ -119,14 +119,20 @@ th {
   position: absolute;
   top: -5rem;
   left: 1rem;
-  padding: 0.75rem;
-  background-color: white;
-  color: #172033;
-  z-index: 10;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background-color: #0645ad;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 0.3rem;
+  text-decoration: none;
 }
 
-.skip-link:focus {
+.skip-link:focus,
+.skip-link:focus-visible {
   top: 1rem;
+  outline: 3px solid #172033;
+  outline-offset: 3px;
 }
 
 a:focus-visible {
@@ -151,6 +157,10 @@ footer {
 }
 
 @media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+
   body {
     background-color: #111827;
     color: #f9fafb;
@@ -188,6 +198,32 @@ footer {
   .skip-link {
     background-color: #1f2937;
     color: white;
+  }
+}
+
+@media (prefers-contrast: more) {
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  header,
+  footer,
+  .card,
+  th {
+    background-color: #ffffff;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+
+  .card,
+  th,
+  td {
+    border: 2px solid #000000;
   }
 }
 
