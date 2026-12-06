@@ -33,3 +33,63 @@ Stránka je vytvořená s ohledem na přístupnost podle WCAG 2.2 úrovně AA. T
 ## Osobní údaje
 
 Před zveřejněním nahraďte v `index.html` ukázkovou e-mailovou adresu `vas.email@example.com` svou skutečnou adresou.
+
+## Výsledky automatických testů
+
+### Lighthouse
+
+- Testovaná kategorie: Accessibility.
+- Výsledek: 95 bodů ze 100.
+- Požadavek zadání: alespoň 95 bodů.
+- Výsledek splňuje požadované minimum.
+
+### WAVE
+
+Při první kontrole WAVE nalezl čtyři chyby kontrastu v navigaci.
+
+U jedné z kontrol byly naměřeny tyto hodnoty:
+
+- Původní barva textu: `#93C5FD`.
+- Barva pozadí: `#FFFFFF`.
+- Naměřený kontrast: `1.8:1`.
+- Požadovaný kontrast pro běžný text podle WCAG AA: `4.5:1`.
+
+Barva odkazu byla následně změněna na `#0645ad` ve světlém režimu.
+
+Opakovanou kontrolu WAVE po opravě je ještě potřeba provést.
+
+## Nálezy a opravy
+
+### Nález 1 – Nedostatečný kontrast odkazů
+
+**Nástroj:** WAVE
+
+**Problém:**
+
+Odkazy v navigaci měly nedostatečný kontrast vůči bílému pozadí. Původní kontrast byl pouze 1.8:1.
+
+**Oprava:**
+
+V souboru `css/style.css` byla změněna barva proměnné `--odkaz` ve světlém režimu z `#93C5FD` na `#0645ad`.
+
+**Opravný commit:** `0bbadb3`
+
+**Stav:** Oprava provedena. Opakovaná kontrola ve WAVE zatím čeká na provedení.
+
+### Nález 2 – Další zjištěný problém
+
+Doplnit po skutečném testování stránky.
+
+- Nástroj nebo způsob zjištění:
+- Popis problému:
+- Provedená oprava:
+- Hash opravného commitu:
+
+### Nález 3 – Další zjištěný problém
+
+Doplnit po skutečném testování stránky.
+
+- Nástroj nebo způsob zjištění:
+- Popis problému:
+- Provedená oprava:
+- Hash opravného commitu:
