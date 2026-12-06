@@ -1,69 +1,60 @@
 # Osobní stránka
 
-Jednostránkové portfolio vytvořené v HTML a CSS. Stránka používá responzivní rozvržení a reaguje na systémové preference uživatele.
+Jednostránkové osobní portfolio vytvořené v HTML a CSS. Stránka představuje moje záliby, dovednosti a kontakt. Používá responzivní rozvržení a reaguje na systémová nastavení uživatele.
 
-## Struktura
+## Nasazená verze
+
+Moje osobní stránka je zveřejněná na GitHub Pages.
+
+[Otevřít osobní stránku](https://samuelbartolotti.github.io/osobni-stranka/)
+
+## Struktura projektu
 
 - `index.html` – obsah a sémantická struktura stránky
 - `css/style.css` – vzhled, responzivní rozvržení a media queries
-- `img/` – tři lokální SVG ilustrace projektů
 - `ACCESSIBILITY.md` – zpráva o přístupnosti a kontrolní seznam WCAG 2.2 A/AA
+- `.github/workflows/pages.yml` – automatické nasazení stránky pomocí GitHub Actions
 
-## Před zveřejněním
+Obrázky u zálib jsou načítány z Unsplash.
 
-V souboru `index.html` zkontrolujte jméno a nahraďte `vas.email@example.com` vlastní e-mailovou adresou. Texty projektů a dovedností upravte tak, aby popisovaly vaše skutečné zkušenosti. Ilustrace ve složce `img/` můžete ponechat nebo nahradit vlastními obrázky; při výměně zachovejte smysluplný alternativní text.
+## Obsah stránky
+
+Stránka obsahuje tyto sekce:
+
+- O mně
+- Moje záliby – šachy, fotbal a programování
+- Dovednosti
+- Kontakt
 
 ## Lokální spuštění
 
-Otevřete `index.html` v prohlížeči. Pro běžnou statickou stránku není potřeba instalovat žádné závislosti ani spouštět build.
+Otevřete soubor `index.html` v prohlížeči. Pro pohodlnější práci můžete ve Visual Studio Code použít rozšíření Live Server.
 
-## Git – práce ve větvi
-
-V existujícím klonu repozitáře nejprve zkontrolujte stav:
-
-```bash
-git status
-git switch -c feature/pristupnost
-```
-
-Nahraďte starý `index.html`, přidejte složku `css/` a `img/` a soubor `ACCESSIBILITY.md`. Pokud v kořeni zůstane původní `style.css`, odstraňte ho, protože nová stránka načítá `css/style.css`.
-
-Před commitem zkontrolujte změny:
-
-```bash
-git status
-git diff
-git add index.html css/style.css img ACCESSIBILITY.md README.md
-git commit -m "feat: doplněn obsah osobní stránky"
-git push -u origin feature/pristupnost
-```
-
-Na GitHubu vytvořte pull request, zkontrolujte změny a sloučte jej do `main`. Potom aktualizujte lokální větev:
-
-```bash
-git switch main
-git pull
-git branch -d feature/pristupnost
-```
-
-Požadavek zadání na nejméně 15 smysluplných commitů musí odpovídat skutečně odděleným krokům vývoje. Nevytvářejte prázdné nebo duplicitní commity jen kvůli počtu.
+Pro správné načtení obrázků z Unsplash je potřeba připojení k internetu.
 
 ## GitHub Pages
 
-V repozitáři otevřete **Settings → Pages**. Jako zdroj zvolte **Deploy from a branch**, větev `main` a složku `/(root)`, poté nastavení uložte. Po dokončení nasazení se adresa webu zobrazí na stránce Pages. Ověřte, že se načte úvodní stránka, CSS i všechny tři obrázky.
+Stránka je zveřejněna pomocí GitHub Pages a automaticky nasazována přes GitHub Actions.
 
-## Přístupnost
-
-Přehled implementovaných postupů a kritérií WCAG 2.2 A/AA je v `ACCESSIBILITY.md`. Automatické audity Lighthouse a WAVE a ruční testy v cílovém prohlížeči je nutné skutečně spustit a jejich výsledky do zprávy doplnit.
+Workflow je uložen v souboru `.github/workflows/pages.yml`. Při každém odeslání změn do větve `main` se automaticky spustí nasazení.
 
 ## Media rules
 
-| Pravidlo       | Co se mění a proč                                                                                     |
-| -------------- | ----------------------------------------------------------------------------------------------------- |
-| Šířka okna     | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky.                |
-| Omezený pohyb  | Pomocí prefers-reduced-motion se vypnou animace, přechody a plynulé rolování.                         |
-| Průhlednost    | Pomocí prefers-reduced-transparency se průhledná pozadí nahradí plnými barvami a vypne se rozostření. |
-| Vynucené barvy | Pomocí forced-colors se používají systémové barvy a zachovávají se viditelné okraje karet a fokus.    |
+| Pravidlo       | Co se mění a proč                                                                                        |
+| -------------- | -------------------------------------------------------------------------------------------------------- |
+| Šířka okna     | Pomocí tří media queries se mění rozložení navigace a zálib podle velikosti obrazovky.                   |
+| Tmavý režim    | Pomocí prefers-color-scheme se barvy stránky přizpůsobují světlému nebo tmavému nastavení zařízení.      |
+| Vyšší kontrast | Pomocí prefers-contrast se nastavují výraznější barvy, okraje a podtržené odkazy.                        |
+| Omezený pohyb  | Pomocí prefers-reduced-motion se vypínají animace, přechody a plynulé rolování.                          |
+| Průhlednost    | Pomocí prefers-reduced-transparency se průhledná pozadí nahrazují plnými barvami a vypíná se rozostření. |
+| Vynucené barvy | Pomocí forced-colors se používají systémové barvy a zachovávají se viditelné okraje karet a fokus.       |
 
-Stránka také ošetřuje kombinaci tmavého režimu a vyššího kontrastu.
-Při současném zapnutí obou nastavení používá černé pozadí a bílý text.
+Stránka také ošetřuje kombinaci tmavého režimu a vyššího kontrastu. Při současném zapnutí obou nastavení používá černé pozadí a bílý text.
+
+## Přístupnost
+
+Stránka je vytvářena s ohledem na pravidla WCAG 2.2 úrovně AA.
+
+Přehled použitých prvků, výsledky testování, nalezené problémy a jejich opravy jsou uvedeny v souboru `ACCESSIBILITY.md`.
+
+Pro kontrolu přístupnosti byly použity nástroje Lighthouse a WAVE a také ruční testování stránky.
